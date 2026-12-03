@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieGo - Delicious Food Delivered to You</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link href="https://googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Foodie<span>Go</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="#restaurants" class="btn-outline">Login</a>
+        <a href="#contact" class="btn-primary">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Delicious food, <span>delivered to you.</span></h1>
+          <p>Order from your favorite local restaurants and get hot, fresh meals delivered straight to your doorstep in 30 minutes.</p>
+          <form class="search-bar" action="#restaurants">
+            <input type="text" placeholder="Enter your delivery location or dish..." aria-label="Search food or location">
+            <button type="submit" class="btn-primary">Search</button>
+          </form>
+        </div>
+        <div class="hero-image">
+          <img src="https://unsplash.com" alt="Assorted gourmet dishes on a table">
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <div class="category-grid">
+          <article class="category-card">
+            <span class="cat-icon">🍕</span>
+            <h3>Pizza</h3>
+          </article>
+          <article class="category-card">
+            <span class="cat-icon">🍔</span>
+            <h3>Burgers</h3>
+          </article>
+          <article class="category-card">
+            <span class="cat-icon">🍣</span>
+            <h3>Sushi</h3>
+          </article>
+          <article class="category-card">
+            <span class="cat-icon">🌮</span>
+            <h3>Mexican</h3>
+          </article>
+          <article class="category-card">
+            <span class="cat-icon">🥗</span>
+            <h3>Healthy</h3>
+          </article>
+          <article class="category-card">
+            <span class="cat-icon">🍰</span>
+            <h3>Desserts</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Restaurants -->
+    <section id="restaurants" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Featured Restaurants</h2>
+        <div class="restaurant-grid">
+          <article class="card">
+            <img src="https://unsplash.com" alt="Wood-fired pepperoni pizza">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>La Bella Pizzeria</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="cuisine">Italian • Wood-Fired Pizza</p>
+              <p class="meta">25–30 mins • Free Delivery</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://unsplash.com" alt="Gourmet cheeseburger with fries">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Burger Haven</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="cuisine">American • Smash Burgers</p>
+              <p class="meta">20–25 mins • $2 Delivery</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://unsplash.com" alt="Fresh salmon sushi platter">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Tokyo Sushi Bar</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p class="cuisine">Japanese • Sushi & Ramen</p>
+              <p class="meta">30–40 mins • Free Delivery</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Offers -->
+    <section id="offers" class="section">
+      <div class="container">
+        <h2 class="section-title">Promo Offers</h2>
+        <div class="promo-grid">
+          <div class="promo-card promo-orange">
+            <h3>50% OFF Your First Order</h3>
+            <p>Use code <strong>WELCOME50</strong> at checkout on orders above $15.</p>
+          </div>
+          <div class="promo-card promo-dark">
+            <h3>Free Weekend Delivery</h3>
+            <p>Enjoy zero delivery fees from all featured restaurants every Saturday & Sunday.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="restaurant-grid">
+          <article class="review-card">
+            <p>"Super fast delivery and the pizza arrived piping hot! Easily my go-to food app."</p>
+            <h4>— Aarav Sharma</h4>
+          </article>
+          <article class="review-card">
+            <p>"Great variety of local restaurants and the weekend free delivery promo saves so much."</p>
+            <h4>— Priya Verma</h4>
+          </article>
+          <article class="review-card">
+            <p>"Clean interface, accurate delivery times, and amazing packaging every single time."</p>
+            <h4>— Rohan Mehta</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Feedback Form -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <h2 class="section-title">Partner With Us or Send Feedback</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Full Name" required>
+          <input type="email" placeholder="Your Email Address" required>
+          <textarea rows="4" placeholder="Your Message or Restaurant Inquiry" required></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 FoodieGo. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
